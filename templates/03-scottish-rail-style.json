@@ -1,0 +1,64 @@
+{
+ "waytemplate": 1,
+ "name": "Scottish rail style",
+ "kind": "design",
+ "data": {
+  "w": 200,
+  "h": 80,
+  "bg": "#1e2a56",
+  "round": 3,
+  "els": [
+   {
+    "type": "rect",
+    "x": 100.0,
+    "y": 68.5,
+    "w": 200,
+    "h": 5,
+    "fill": "#ffffff"
+   },
+   {
+    "type": "train",
+    "x": 24,
+    "y": 32,
+    "w": 26,
+    "h": 36,
+    "fill": "#ffffff"
+   },
+   {
+    "type": "text",
+    "x": 106.0,
+    "y": 23,
+    "w": 120,
+    "h": 26.0,
+    "text": "Waverley",
+    "size": 20,
+    "fill": "#ffffff",
+    "font": "Nunito Sans",
+    "align": "left",
+    "bold": true
+   },
+   {
+    "type": "text",
+    "x": 106.0,
+    "y": 47,
+    "w": 120,
+    "h": 14.3,
+    "text": "Platforms 1 to 4",
+    "size": 11,
+    "fill": "#ffffff",
+    "font": "Nunito Sans",
+    "align": "left",
+    "bold": false
+   },
+   {
+    "type": "arrow",
+    "x": 179,
+    "y": 33,
+    "w": 28,
+    "h": 24,
+    "fill": "#ffffff",
+    "rot": 0
+   }
+  ]
+ }
+}

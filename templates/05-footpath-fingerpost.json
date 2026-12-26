@@ -1,0 +1,56 @@
+{
+ "waytemplate": 1,
+ "name": "Footpath fingerpost",
+ "kind": "design",
+ "data": {
+  "w": 220,
+  "h": 50,
+  "bg": "#14532d",
+  "round": 8,
+  "els": [
+   {
+    "type": "walker",
+    "x": 24,
+    "y": 25,
+    "w": 20,
+    "h": 34,
+    "fill": "#ffffff"
+   },
+   {
+    "type": "text",
+    "x": 109.0,
+    "y": 19,
+    "w": 130,
+    "h": 22.1,
+    "text": "River path",
+    "size": 17,
+    "fill": "#ffffff",
+    "font": "Overpass",
+    "align": "left",
+    "bold": true
+   },
+   {
+    "type": "text",
+    "x": 109.0,
+    "y": 37,
+    "w": 130,
+    "h": 11.7,
+    "text": "10 minutes",
+    "size": 9,
+    "fill": "#ffffff",
+    "font": "Overpass",
+    "align": "left",
+    "bold": false
+   },
+   {
+    "type": "arrow",
+    "x": 196,
+    "y": 25,
+    "w": 30,
+    "h": 24,
+    "fill": "#ffffff",
+    "rot": 0
+   }
+  ]
+ }
+}

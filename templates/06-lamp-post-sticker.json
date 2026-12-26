@@ -1,0 +1,56 @@
+{
+ "waytemplate": 1,
+ "name": "Lamp post sticker",
+ "kind": "design",
+ "data": {
+  "w": 60,
+  "h": 90,
+  "bg": "#101418",
+  "round": 6,
+  "els": [
+   {
+    "type": "bike",
+    "x": 30,
+    "y": 24,
+    "w": 40,
+    "h": 30,
+    "fill": "#8bd21e"
+   },
+   {
+    "type": "text",
+    "x": 30.0,
+    "y": 51,
+    "w": 52,
+    "h": 16.9,
+    "text": "Station",
+    "size": 13,
+    "fill": "#ffffff",
+    "font": "Overpass",
+    "align": "center",
+    "bold": true
+   },
+   {
+    "type": "text",
+    "x": 30.0,
+    "y": 63,
+    "w": 52,
+    "h": 9.1,
+    "text": "5 min ride",
+    "size": 7,
+    "fill": "#ffffff",
+    "font": "Overpass",
+    "align": "center",
+    "bold": false
+   },
+   {
+    "type": "arrow",
+    "x": 30,
+    "y": 77,
+    "w": 26,
+    "h": 18,
+    "fill": "#8bd21e",
+    "rot": 0
+   }
+  ]
+ }
+}

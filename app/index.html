@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en-GB">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' file:; script-src 'self' file:; style-src 'self' file: 'unsafe-inline'; img-src 'self' file: data: blob:; font-src 'self' file: data:">
+<title>wayPrint</title>
+<link rel="stylesheet" href="vendor/fonts.css">
+<link rel="stylesheet" href="style.css">
+<main>
+<header><h1>wayPrint</h1><div class="actions"><button id="save">Save PDF</button><button class="primary" id="print">Print</button></div></header>
+<div class="seg"><button id="mSign">Cycle signs</button><button id="mDesign">Designer</button></div>
+<p id="status" role="status"></p>
+<div class="grid">
+<div class="stagewrap card">
+<div class="stage" id="stage" tabindex="0" aria-label="Preview"></div>
+<div class="under"><div class="chips" id="exports"></div><button id="whole" aria-pressed="false">Whole sheet</button></div>
+</div>
+<div class="card">
+<nav id="tabs"></nav>
+<div id="controls"></div>
+</div>
+</div>
+</main>
+<script src="vendor/jspdf.umd.min.js"></script>
+<script src="vendor/fontdata.js"></script>
+<script src="vendor/templates.js"></script>
+<script src="signs.js"></script>
+<script src="designer.js"></script>
+<script src="app.js"></script>
+</html>

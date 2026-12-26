@@ -1,0 +1,68 @@
+{
+ "waytemplate": 1,
+ "name": "Bus stop label",
+ "kind": "design",
+ "data": {
+  "w": 100,
+  "h": 140,
+  "bg": "#ffffff",
+  "round": 4,
+  "els": [
+   {
+    "type": "rect",
+    "x": 50.0,
+    "y": 17.0,
+    "w": 100,
+    "h": 34,
+    "fill": "#c8102e"
+   },
+   {
+    "type": "text",
+    "x": 50.0,
+    "y": 17,
+    "w": 84,
+    "h": 22.1,
+    "text": "Bus stop",
+    "size": 17,
+    "fill": "#ffffff",
+    "font": "Hammersmith One",
+    "align": "center",
+    "bold": false
+   },
+   {
+    "type": "text",
+    "x": 50.0,
+    "y": 58,
+    "w": 84,
+    "h": 33.8,
+    "text": "Towards\nTown centre",
+    "size": 13,
+    "fill": "#101418",
+    "font": "Hammersmith One",
+    "align": "center",
+    "bold": false
+   },
+   {
+    "type": "rect",
+    "x": 50.0,
+    "y": 84.5,
+    "w": 80,
+    "h": 1,
+    "fill": "#101418"
+   },
+   {
+    "type": "text",
+    "x": 50.0,
+    "y": 108,
+    "w": 84,
+    "h": 19.5,
+    "text": "12  47  185",
+    "size": 15,
+    "fill": "#101418",
+    "font": "Overpass",
+    "align": "center",
+    "bold": true
+   }
+  ]
+ }
+}

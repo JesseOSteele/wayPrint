@@ -1,0 +1,71 @@
+{
+  "name": "wayprint",
+  "productName": "wayPrint",
+  "version": "0.1.0-beta.1",
+  "description": "Design and print guerrilla wayfinding signs and labels",
+  "author": "Jesse",
+  "license": "GPL-3.0-or-later",
+  "main": "main.js",
+  "scripts": {
+    "prepare-assets": "node scripts/prepare.js",
+    "start": "npm run prepare-assets && electron .",
+    "dist": "npm run prepare-assets && electron-builder --publish never"
+  },
+  "build": {
+    "appId": "uk.wayprint.app",
+    "publish": null,
+    "icon": "assets/icon-1024.png",
+    "files": [
+      "main.js",
+      "preload.js",
+      "app/**"
+    ],
+    "artifactName": "wayPrint-${version}-${os}-${arch}.${ext}",
+    "mac": {
+      "target": [
+        {
+          "target": "dmg",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "identity": null
+    },
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ]
+    },
+    "linux": {
+      "target": [
+        {
+          "target": "AppImage",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "category": "Graphics"
+    }
+  },
+  "dependencies": {
+    "@fontsource/bebas-neue": "5.3.1",
+    "@fontsource/hammersmith-one": "5.3.1",
+    "@fontsource/montserrat": "5.3.1",
+    "@fontsource/nunito-sans": "5.3.1",
+    "@fontsource/oswald": "5.3.1",
+    "@fontsource/overpass": "5.3.1",
+    "@fontsource/zilla-slab": "5.3.1",
+    "jspdf": "4.2.1"
+  },
+  "devDependencies": {
+    "electron": "43.9.2",
+    "electron-builder": "26.18.0"
+  }
+}

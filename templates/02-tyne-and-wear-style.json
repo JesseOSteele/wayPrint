@@ -1,0 +1,56 @@
+{
+ "waytemplate": 1,
+ "name": "Tyne and Wear style",
+ "kind": "design",
+ "data": {
+  "w": 200,
+  "h": 70,
+  "bg": "#ffd200",
+  "round": 3,
+  "els": [
+   {
+    "type": "train",
+    "x": 22,
+    "y": 35,
+    "w": 24,
+    "h": 34,
+    "fill": "#101418"
+   },
+   {
+    "type": "text",
+    "x": 101.0,
+    "y": 27,
+    "w": 118,
+    "h": 23.4,
+    "text": "Central Station",
+    "size": 18,
+    "fill": "#101418",
+    "font": "Zilla Slab",
+    "align": "left",
+    "bold": true
+   },
+   {
+    "type": "text",
+    "x": 101.0,
+    "y": 50,
+    "w": 118,
+    "h": 11.7,
+    "text": "Trains towards the coast",
+    "size": 9,
+    "fill": "#101418",
+    "font": "Zilla Slab",
+    "align": "left",
+    "bold": false
+   },
+   {
+    "type": "arrow",
+    "x": 178,
+    "y": 35,
+    "w": 28,
+    "h": 24,
+    "fill": "#101418",
+    "rot": 0
+   }
+  ]
+ }
+}

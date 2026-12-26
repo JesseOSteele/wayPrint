@@ -12,8 +12,7 @@
   <a href="#download"><b>Download</b></a> &nbsp;·&nbsp;
   <a href="#printing"><b>Printing</b></a> &nbsp;·&nbsp;
   <a href="#templates"><b>Templates</b></a> &nbsp;·&nbsp;
-  <a href="https://github.com/JesseOSteele/discPrint"><b>discPrint</b></a> &nbsp;·&nbsp;
-  <a href="https://github.com/JesseOSteele/jobBench"><b>jobBench</b></a>
+  <a href="https://jesseosteele.github.io/openBench/"><b>openBench</b></a>
 </p>
 
 wayPrint is a small app for making your own wayfinding signs and labels: cycle routes, stations, paths and cycle parking.
@@ -109,6 +108,7 @@ GNU General Public License as published by the Free Software Foundation, either 
 (at your option) any later version. See [LICENSE](LICENSE). The bundled fonts and jsPDF keep their own licences.
 
 <p align="center">
-  <a href="https://github.com/JesseOSteele/discPrint"><img src="assets/also-discprint.png" alt="Also from me: discPrint, CD labels and case inserts" width="100%"></a>
-  <a href="https://github.com/JesseOSteele/jobBench"><img src="assets/also-jobbench.png" alt="Also from me: jobBench, a tracker for repair jobs, parts, time and pay" width="100%"></a>
+  <a href="https://jesseosteele.github.io/openBench/"><img src="assets/openbench.png" alt="wayPrint is part of openBench. See all the apps." width="100%"></a>
+  <a href="https://github.com/JesseOSteele/discPrint"><img src="assets/also-discprint.png" alt="Also in openBench: discPrint, CD labels and case inserts" width="100%"></a>
+  <a href="https://github.com/JesseOSteele/jobBench"><img src="assets/also-jobbench.png" alt="Also in openBench: jobBench, repair job tracker" width="100%"></a>
 </p>

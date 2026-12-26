@@ -522,3 +522,4 @@
     build();
   })();
 })();
+document.getElementById('obver').textContent=window.APP_VERSION?'Version '+window.APP_VERSION+'.':'';

@@ -1,0 +1,70 @@
+{
+ "waytemplate": 1,
+ "name": "Scottish rail: platforms",
+ "kind": "design",
+ "data": {
+  "w": 220,
+  "h": 80,
+  "bg": "#1e2a56",
+  "round": 2,
+  "els": [
+   {
+    "type": "rect",
+    "x": 38.0,
+    "y": 40.0,
+    "w": 56,
+    "h": 56,
+    "fill": "#ffffff",
+    "round": 4
+   },
+   {
+    "type": "text",
+    "x": 38,
+    "y": 41,
+    "w": 44,
+    "h": 52.0,
+    "text": "4",
+    "size": 40,
+    "fill": "#1e2a56",
+    "font": "Nunito Sans",
+    "align": "center",
+    "bold": true
+   },
+   {
+    "type": "text",
+    "x": 128.0,
+    "y": 27,
+    "w": 100,
+    "h": 22.1,
+    "text": "Platform",
+    "size": 17,
+    "fill": "#ffffff",
+    "font": "Nunito Sans",
+    "align": "left",
+    "bold": true
+   },
+   {
+    "type": "text",
+    "x": 128.0,
+    "y": 52,
+    "w": 100,
+    "h": 16.9,
+    "text": "Àrd-ùrlar",
+    "size": 13,
+    "fill": "#8fd6a0",
+    "font": "Nunito Sans",
+    "align": "left",
+    "bold": false
+   },
+   {
+    "type": "arrow",
+    "x": 198,
+    "y": 40,
+    "w": 26,
+    "h": 24,
+    "fill": "#ffffff",
+    "rot": 0
+   }
+  ]
+ }
+}

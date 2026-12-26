@@ -1,0 +1,39 @@
+{
+ "waytemplate": 1,
+ "name": "Scottish rail: station name",
+ "kind": "design",
+ "data": {
+  "w": 240,
+  "h": 80,
+  "bg": "#1e2a56",
+  "round": 2,
+  "els": [
+   {
+    "type": "text",
+    "x": 120,
+    "y": 28,
+    "w": 216,
+    "h": 35.1,
+    "text": "Glasgow Central",
+    "size": 27,
+    "fill": "#ffffff",
+    "font": "Nunito Sans",
+    "align": "center",
+    "bold": true
+   },
+   {
+    "type": "text",
+    "x": 120,
+    "y": 57,
+    "w": 216,
+    "h": 23.4,
+    "text": "Glaschu Mheadhain",
+    "size": 18,
+    "fill": "#8fd6a0",
+    "font": "Nunito Sans",
+    "align": "center",
+    "bold": false
+   }
+  ]
+ }
+}

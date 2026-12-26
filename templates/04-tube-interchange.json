@@ -1,0 +1,86 @@
+{
+ "waytemplate": 1,
+ "name": "Tube: change here",
+ "kind": "design",
+ "data": {
+  "w": 200,
+  "h": 90,
+  "bg": "#ffffff",
+  "round": 2,
+  "els": [
+   {
+    "type": "text",
+    "x": 100.0,
+    "y": 17,
+    "w": 176,
+    "h": 16.9,
+    "text": "Change here for",
+    "size": 13,
+    "fill": "#003688",
+    "font": "Hammersmith One",
+    "align": "left",
+    "bold": false
+   },
+   {
+    "type": "rect",
+    "x": 100.0,
+    "y": 41.0,
+    "w": 176,
+    "h": 22,
+    "fill": "#0098d4"
+   },
+   {
+    "type": "text",
+    "x": 85.0,
+    "y": 41,
+    "w": 130,
+    "h": 16.9,
+    "text": "Victoria line",
+    "size": 13,
+    "fill": "#ffffff",
+    "font": "Hammersmith One",
+    "align": "left",
+    "bold": false
+   },
+   {
+    "type": "arrow",
+    "x": 172,
+    "y": 41,
+    "w": 20,
+    "h": 16,
+    "fill": "#ffffff",
+    "rot": 0
+   },
+   {
+    "type": "rect",
+    "x": 100.0,
+    "y": 69.0,
+    "w": 176,
+    "h": 22,
+    "fill": "#e32017"
+   },
+   {
+    "type": "text",
+    "x": 85.0,
+    "y": 69,
+    "w": 130,
+    "h": 16.9,
+    "text": "Central line",
+    "size": 13,
+    "fill": "#ffffff",
+    "font": "Hammersmith One",
+    "align": "left",
+    "bold": false
+   },
+   {
+    "type": "arrow",
+    "x": 172,
+    "y": 69,
+    "w": 20,
+    "h": 16,
+    "fill": "#ffffff",
+    "rot": 180
+   }
+  ]
+ }
+}

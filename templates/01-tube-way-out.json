@@ -1,0 +1,35 @@
+{
+ "waytemplate": 1,
+ "name": "Tube: way out",
+ "kind": "design",
+ "data": {
+  "w": 200,
+  "h": 60,
+  "bg": "#ffd300",
+  "round": 2,
+  "els": [
+   {
+    "type": "arrow",
+    "x": 26,
+    "y": 30,
+    "w": 30,
+    "h": 26,
+    "fill": "#101418",
+    "rot": 180
+   },
+   {
+    "type": "text",
+    "x": 119.5,
+    "y": 31,
+    "w": 135,
+    "h": 39.0,
+    "text": "Way out",
+    "size": 30,
+    "fill": "#101418",
+    "font": "Hammersmith One",
+    "align": "left",
+    "bold": false
+   }
+  ]
+ }
+}

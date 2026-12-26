@@ -39,7 +39,7 @@ It is free software. Your designs stay on your own computer.
 | **Cycle signs** | Cycleway, NCN, LCN and path badges, crossings, side roads, split paths and Sheffield stands. |
 | **Designer** | Boxes, circles, arrows, words and pictograms. Drag them into place. |
 | **Your own artwork** | Import SVG, PNG or JPEG files, and TTF, OTF or WOFF fonts. |
-| **Templates** | Underground, Tyne and Wear and Scottish rail styles, bus stops, fingerposts and stickers. |
+| **Templates** | Tube and Scottish rail style sets (with Gaelic), Tyne and Wear style, bus stops, fingerposts and stickers. |
 | **Sharing** | Save a sign as a template file and send it to someone else. |
 | **Export** | PDF, SVG and PNG. |
 | **Printing** | Fill an A4 sheet with copies at the size you choose, with cut lines. |

@@ -1,0 +1,81 @@
+{
+ "waytemplate": 1,
+ "name": "Scottish rail: directions",
+ "kind": "design",
+ "data": {
+  "w": 220,
+  "h": 90,
+  "bg": "#1e2a56",
+  "round": 2,
+  "els": [
+   {
+    "type": "train",
+    "x": 24,
+    "y": 25,
+    "w": 22,
+    "h": 30,
+    "fill": "#ffffff"
+   },
+   {
+    "type": "text",
+    "x": 111.0,
+    "y": 25,
+    "w": 130,
+    "h": 23.4,
+    "text": "Trains",
+    "size": 18,
+    "fill": "#ffffff",
+    "font": "Nunito Sans",
+    "align": "left",
+    "bold": true
+   },
+   {
+    "type": "arrow",
+    "x": 194,
+    "y": 25,
+    "w": 24,
+    "h": 22,
+    "fill": "#ffffff",
+    "rot": 0
+   },
+   {
+    "type": "rect",
+    "x": 110.0,
+    "y": 45.5,
+    "w": 196,
+    "h": 1,
+    "fill": "#ffffff"
+   },
+   {
+    "type": "bike",
+    "x": 24,
+    "y": 66,
+    "w": 28,
+    "h": 20,
+    "fill": "#ffffff"
+   },
+   {
+    "type": "text",
+    "x": 111.0,
+    "y": 67,
+    "w": 130,
+    "h": 23.4,
+    "text": "Cycle parking",
+    "size": 18,
+    "fill": "#ffffff",
+    "font": "Nunito Sans",
+    "align": "left",
+    "bold": true
+   },
+   {
+    "type": "arrow",
+    "x": 194,
+    "y": 67,
+    "w": 24,
+    "h": 22,
+    "fill": "#ffffff",
+    "rot": 180
+   }
+  ]
+ }
+}

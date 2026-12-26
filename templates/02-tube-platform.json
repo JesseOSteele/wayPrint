@@ -1,0 +1,69 @@
+{
+ "waytemplate": 1,
+ "name": "Tube: platform direction",
+ "kind": "design",
+ "data": {
+  "w": 220,
+  "h": 80,
+  "bg": "#ffffff",
+  "round": 2,
+  "els": [
+   {
+    "type": "rect",
+    "x": 110.0,
+    "y": 14.0,
+    "w": 220,
+    "h": 28,
+    "fill": "#0098d4"
+   },
+   {
+    "type": "text",
+    "x": 110.0,
+    "y": 14,
+    "w": 196,
+    "h": 22.1,
+    "text": "Victoria line",
+    "size": 17,
+    "fill": "#ffffff",
+    "font": "Hammersmith One",
+    "align": "left",
+    "bold": false
+   },
+   {
+    "type": "text",
+    "x": 87.0,
+    "y": 53,
+    "w": 150,
+    "h": 27.3,
+    "text": "Northbound",
+    "size": 21,
+    "fill": "#003688",
+    "font": "Hammersmith One",
+    "align": "left",
+    "bold": false
+   },
+   {
+    "type": "text",
+    "x": 87.0,
+    "y": 70,
+    "w": 150,
+    "h": 13.0,
+    "text": "Platform 3",
+    "size": 10,
+    "fill": "#003688",
+    "font": "Hammersmith One",
+    "align": "left",
+    "bold": false
+   },
+   {
+    "type": "arrow",
+    "x": 192,
+    "y": 54,
+    "w": 30,
+    "h": 26,
+    "fill": "#003688",
+    "rot": 0
+   }
+  ]
+ }
+}

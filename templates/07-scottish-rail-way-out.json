@@ -1,0 +1,48 @@
+{
+ "waytemplate": 1,
+ "name": "Scottish rail: way out",
+ "kind": "design",
+ "data": {
+  "w": 200,
+  "h": 70,
+  "bg": "#1e2a56",
+  "round": 2,
+  "els": [
+   {
+    "type": "arrow",
+    "x": 25,
+    "y": 35,
+    "w": 28,
+    "h": 24,
+    "fill": "#ffffff",
+    "rot": 180
+   },
+   {
+    "type": "text",
+    "x": 119.0,
+    "y": 24,
+    "w": 138,
+    "h": 29.9,
+    "text": "Way out",
+    "size": 23,
+    "fill": "#ffffff",
+    "font": "Nunito Sans",
+    "align": "left",
+    "bold": true
+   },
+   {
+    "type": "text",
+    "x": 119.0,
+    "y": 50,
+    "w": 138,
+    "h": 19.5,
+    "text": "Slighe a-mach",
+    "size": 15,
+    "fill": "#8fd6a0",
+    "font": "Nunito Sans",
+    "align": "left",
+    "bold": false
+   }
+  ]
+ }
+}
